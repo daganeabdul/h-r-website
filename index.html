@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./src/output.css" rel="stylesheet">
+    <title>Vite + React</title>
+  </head>
+  <body>
+
+
+    <div id="root"></div>
+        <!-- Dashboard Content -->
+<main class="flex-1 p-6 bg-gray-100">
+  <!-- Header -->
+  <div class="flex justify-between items-center mb-6">
+    <h1 class="text-2xl font-bold text-gray-800">Dashboard</h1>
+    <span class="text-gray-600 text-sm">
+      <!-- Today’s Date -->
+      <script>
+        document.write(new Date().toDateString());
+      </script>
+    </span>
+  </div>
+
+  <!-- Stats Cards -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+    <!-- Hotel Bookings -->
+    <div class="bg-white shadow rounded-xl p-6">
+      <h2 class="text-lg font-semibold text-gray-700">Hotel Bookings</h2>
+      <p class="mt-4 text-3xl font-bold text-blue-600">120</p>
+      <p class="text-sm text-gray-500">This Month</p>
+    </div>
+
+    <!-- Available Rooms -->
+    <div class="bg-white shadow rounded-xl p-6">
+      <h2 class="text-lg font-semibold text-gray-700">Available Rooms</h2>
+      <p class="mt-4 text-3xl font-bold text-green-600">45</p>
+      <p class="text-sm text-gray-500">Currently Free</p>
+    </div>
+
+    <!-- Restaurant Orders -->
+    <div class="bg-white shadow rounded-xl p-6">
+      <h2 class="text-lg font-semibold text-gray-700">Restaurant Orders</h2>
+      <p class="mt-4 text-3xl font-bold text-yellow-600">320</p>
+      <p class="text-sm text-gray-500">This Week</p>
+    </div>
+
+    <!-- Revenue -->
+    <div class="bg-white shadow rounded-xl p-6">
+      <h2 class="text-lg font-semibold text-gray-700">Revenue</h2>
+      <p class="mt-4 text-3xl font-bold text-purple-600">$25,400</p>
+      <p class="text-sm text-gray-500">This Month</p>
+    </div>
+  </div>
+</main>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
